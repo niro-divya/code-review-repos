@@ -11,6 +11,6 @@ public class StatusController {
 
     @PostMapping("/api/v1/status")
     public Map<String, Object> status() {
-        return Map.of("service", "account-service", "ready", true);
+        return Map.of("service", "account-service", "ready", true, "version", System.getenv("APP_VERSION").trim());
     }
 }
